@@ -1,0 +1,66 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "连接风扇灯",
+        "description": "风扇灯通过局域网本地控制（miIO，UDP 54321），不经过小米云端。请填写 IP 地址与 32 位 miIO token。",
+        "data": {
+          "ip": "IP 地址",
+          "token": "miIO token",
+          "name": "名称"
+        },
+        "data_description": {
+          "ip": "风扇灯的局域网 IPv4 地址，例如 192.168.1.31",
+          "token": "32 位十六进制 token，由米家 token 导出工具获取",
+          "name": "在 Home Assistant 中显示的名称，例如 客厅风扇灯"
+        }
+      }
+    },
+    "error": {
+      "cannot_reach": "设备没有响应 miIO 握手，请检查 IP 地址与网络。",
+      "invalid_auth": "设备拒绝了该 token。设备重置后 token 会变化，需要重新获取。",
+      "invalid_token_format": "token 必须是 32 位十六进制字符。",
+      "unknown": "未知错误，请查看 Home Assistant 日志。"
+    },
+    "abort": {
+      "already_configured": "该风扇灯已经添加过了。"
+    }
+  },
+  "entity": {
+    "fan": {
+      "fan": {
+        "name": "风扇"
+      }
+    },
+    "switch": {
+      "off_to_center": {
+        "name": "关机回正"
+      },
+      "lamp_delay": {
+        "name": "灯光延时"
+      },
+      "fan_delay": {
+        "name": "风扇延时"
+      }
+    },
+    "number": {
+      "lamp_delay_time": {
+        "name": "灯光延时时间"
+      },
+      "fan_delay_time": {
+        "name": "风扇延时时间"
+      }
+    },
+    "sensor": {
+      "lamp_delay_remaining": {
+        "name": "灯光延时剩余"
+      },
+      "fan_delay_remaining": {
+        "name": "风扇延时剩余"
+      },
+      "fan_level": {
+        "name": "风机档位"
+      }
+    }
+  }
+}

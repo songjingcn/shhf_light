@@ -1,0 +1,12 @@
+{
+  "domain": "shhf_light",
+  "name": "SHHF Fan Light",
+  "codeowners": ["@songjingcn"],
+  "config_flow": true,
+  "documentation": "https://github.com/songjingcn/shhf_light",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/songjingcn/shhf_light/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

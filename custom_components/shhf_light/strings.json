@@ -1,0 +1,66 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to your fan light",
+        "description": "The fan light is controlled locally over the LAN (miIO, UDP 54321). Enter the IP address and the 32 character miIO token.",
+        "data": {
+          "ip": "IP address",
+          "token": "miIO token",
+          "name": "Name"
+        },
+        "data_description": {
+          "ip": "IPv4 address of the fan light, for example 192.168.1.31",
+          "token": "32 hex characters, as exported by the Xiaomi cloud token extractor",
+          "name": "Name shown in Home Assistant, for example Living room fan light"
+        }
+      }
+    },
+    "error": {
+      "cannot_reach": "The device did not answer the miIO handshake. Check the IP address and the network.",
+      "invalid_auth": "The token was rejected by the device. Re-read the token, it changes after a factory reset.",
+      "invalid_token_format": "The token must be exactly 32 hexadecimal characters.",
+      "unknown": "Unexpected error, see the Home Assistant log for details."
+    },
+    "abort": {
+      "already_configured": "This fan light is already configured."
+    }
+  },
+  "entity": {
+    "fan": {
+      "fan": {
+        "name": "Fan"
+      }
+    },
+    "switch": {
+      "off_to_center": {
+        "name": "Off to centre"
+      },
+      "lamp_delay": {
+        "name": "Lamp delay"
+      },
+      "fan_delay": {
+        "name": "Fan delay"
+      }
+    },
+    "number": {
+      "lamp_delay_time": {
+        "name": "Lamp delay time"
+      },
+      "fan_delay_time": {
+        "name": "Fan delay time"
+      }
+    },
+    "sensor": {
+      "lamp_delay_remaining": {
+        "name": "Lamp delay remaining"
+      },
+      "fan_delay_remaining": {
+        "name": "Fan delay remaining"
+      },
+      "fan_level": {
+        "name": "Fan level"
+      }
+    }
+  }
+}
